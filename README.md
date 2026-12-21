@@ -25,4 +25,4 @@ Signed for Windows · Signed and notarized for Mac · [Windows and Mac checksums
 
 Linux x64 · Unsigned · [Linux checksum](https://github.com/mooniethegreat/HarnessOne/releases/download/v1.4.2/linux.sha256)
 
-[All releases](https://github.com/mooniethegreat/HarnessOne/releases) · [HarnessOne Pro](https://munarlabs.com/shop/harnessone/)
+[All releases](https://github.com/mooniethegreat/HarnessOne/releases) · [HarnessOne Pro](https://munarlabs.com/harnessone/)
